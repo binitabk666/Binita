@@ -1,0 +1,32 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  height: 70vh;
+}
+
+.example {
+  padding: 15px;
+  border: 2px dashed #ccc;
+  background: #f9f9f9;
+}
+
+.css-demo h1 {
+  color: darkblue;
+  text-align: center;
+  font-size: 28px;
+  transition: transform 0.3s;
+}
+
+.css-demo h1:hover {
+  transform: scale(1.1);
+  color: crimson;
+}
+
+.dark-mode .list-group-item {
+  background: rgba(40,40,50,0.85) !important;
+  color: #f4f4f9 !important;
+  border-color: #444 !important;
+}

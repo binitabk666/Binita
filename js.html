@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My ePortfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #e3f2fd 0%, #87ceeb 100%);
+    }
+    .glass-card {
+      background: rgba(255,255,255,0.15);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px 0 rgba(31,38,135,0.37);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+    .section-title {
+      color: #3f82d8;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    footer a:hover {
+      color: #87ceeb !important;
+    }
+
+    /* Dark mode styles */
+    .dark-mode {
+      background: linear-gradient(135deg, #232526 0%, #414345 100%) !important;
+      color: #f4f4f9 !important;
+    }
+    .dark-mode .glass-card,
+    .dark-mode .card,
+    .dark-mode .bg-white,
+    .dark-mode .bg-light {
+      background: rgba(40,40,50,0.85) !important;
+      color: #f4f4f9 !important;
+      border-color: #444 !important;
+    }
+    .dark-mode .navbar,
+    .dark-mode .bg-primary,
+    .dark-mode footer {
+      background-color: #232526 !important;
+    }
+    .dark-mode .btn-light {
+      background: #444 !important;
+      color: #fff !important;
+      border: none;
+    }
+    .dark-mode .btn-dark {
+      background: #f4f4f9 !important;
+      color: #232526 !important;
+    }
+    .dark-mode pre,
+    .dark-mode code {
+      background: #232526 !important;
+      color: #f4f4f9 !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- Dark Mode Toggle Button -->
+  <button id="darkModeToggle" class="btn btn-dark position-fixed" style="top:30px; right:30px; z-index:1050;">
+    <i class="fas fa-moon"></i> Dark Mode
+  </button>
+  <!-- Navbar start -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #87ceeb;">
+    <div class="container-fluid d-flex align-items-center">
+      <!-- Full Stack Development Logo -->
+      <img src="logo.png" alt="Full Stack Logo" style="height:40px; margin-right:12px;">
+      <a class="navbar-brand fw-bold" href="index.html">ePortfolio</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="fullstack.html">What is Full Stack?</a></li>
+            <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+            <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+            <li class="nav-item"><a class="nav-link" href="bs.html">Bootstrap</a></li>
+            <li class="nav-item"><a class="nav-link active" href="js.html">JavaScript</a></li>
+        </ul>
+        <!-- Login Button -->
+        <a href="login.html" class="btn btn-outline-light ms-3">Login</a>
+      </div>
+    </div>
+  </nav>
+  <!-- title start -->
+  <div class="container-fluid py-5" style="margin-top: 0px; background-color: #18327c;">
+    <h1 class="display-5 fw-bold text-center text-white">JavaScript</h1>
+    <div class="d-flex justify-content-center mt-3">
+      <a href="#about-js" id="learnMoreBtn" class="btn btn-light btn-lg shadow">Learn More</a>
+    </div>
+  </div>
+  <!-- title end -->
+
+  <!-- Content start -->
+  <main class="container my-5" id="about-js">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card glass-card p-4 mb-4">
+          <h2 class="section-title mb-3">What is JavaScript?</h2>
+          <p>
+            <span class="fw-semibold text-primary">JavaScript</span> is a powerful scripting language that enables interactive and dynamic features on web pages. It can update content, validate forms, create animations, and much more.
+          </p>
+          <ul class="list-group list-group-flush mb-3">
+            <li class="list-group-item bg-transparent text-dark"><strong>Dynamic:</strong> Change HTML and CSS on the fly.</li>
+            <li class="list-group-item bg-transparent text-dark"><strong>Interactive:</strong> Respond to user actions and events.</li>
+            <li class="list-group-item bg-transparent text-dark"><strong>Versatile:</strong> Used for frontend, backend, and even mobile apps.</li>
+          </ul>
+          <pre class="bg-light rounded p-3"><code>// Show an alert
+function greet() {
+  alert("Hello! Welcome to my ePortfolio.");
+}
+
+// Change text on button click
+function changeText() {
+  document.getElementById('js-demo-text').textContent = "Text changed by JavaScript!";
+}
+
+// Simple counter
+let count = 0;
+function incrementCounter() {
+  count++;
+  document.getElementById('counter').textContent = count;
+}
+</code></pre>
+          <div class="example mt-3 p-3 bg-white rounded shadow-sm text-center">
+            <button class="btn btn-warning active mb-2" onclick="greet()">Click Me!</button>
+            <div class="mt-3">
+              <span id="js-demo-text">This is some text.</span>
+              <button class="btn btn-info ms-2" onclick="changeText()">Change Text</button>
+            </div>
+            <div class="mt-3">
+              <span class="fw-bold">Counter: <span id="counter">0</span></span>
+              <button class="btn btn-success ms-2" onclick="incrementCounter()">Increment</button>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- Section: Simple JavaScript Function Example -->
+    <section class="container my-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card glass-card p-4 mb-4">
+            <h2 class="section-title mb-3 text-center">Simple JavaScript Function Example</h2>
+            <p>
+              JavaScript functions let you group code and run it whenever you want. Here’s a basic example:
+            </p>
+            <div class="bg-light rounded shadow-sm p-3 mb-3">
+              <strong>Example JS Code:</strong>
+              <pre class="bg-white rounded p-3 mb-0"><code>// This function adds two numbers and returns the result
+function addNumbers(a, b) {
+  return a + b;
+}
+
+// Usage:
+let sum = addNumbers(5, 3); // sum is 8
+</code></pre>
+            </div>
+            <div class="example mt-3 p-3 bg-white rounded shadow-sm text-center">
+              <button class="btn btn-primary" onclick="document.getElementById('js-sum-result').textContent = addNumbers(5,3);">
+                Show 5 + 3
+              </button>
+              <div class="mt-2">
+                <span class="fw-bold">Result: <span id="js-sum-result">?</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Explaining DOM Manipulation with Examples -->
+    <section class="container my-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card glass-card p-4 mb-4">
+            <h2 class="section-title mb-3 text-center">DOM Manipulation in JavaScript</h2>
+            <p>
+              <span class="fw-semibold text-primary">DOM (Document Object Model) manipulation</span> lets you change HTML elements, content, and styles dynamically using JavaScript. This is how you make web pages interactive!
+            </p>
+            <div class="bg-light rounded shadow-sm p-3 mb-3">
+              <strong>Example: Change the color and text of a paragraph</strong>
+              <pre class="bg-white rounded p-3 mb-0"><code>// HTML:
+// &lt;p id="dom-demo"&gt;This is a DOM example.&lt;/p&gt;
+// &lt;button onclick="changeDom()"&gt;Change DOM&lt;/button&gt;
+
+// JavaScript:
+function changeDom() {
+  const para = document.getElementById('dom-demo');
+  para.textContent = "The DOM has been changed!";
+  para.style.color = "#d63384";
+  para.style.fontWeight = "bold";
+}
+</code></pre>
+            </div>
+            <div class="example mt-3 p-3 bg-white rounded shadow-sm text-center">
+              <p id="dom-demo">This is a DOM example.</p>
+              <button class="btn btn-danger" onclick="changeDom()">Change DOM</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Content end -->
+
+  <!-- Back to Top Button -->
+<button id="backToTop" class="btn btn-info rounded-circle" style="position:fixed; bottom:30px; right:30px; display:none; z-index:999;">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+  <footer class="bg-primary text-white py-4 mt-5">
+    <div class="container text-center">
+      <div class="mb-3">
+        <a href="https://linkedin.com/" target="_blank" class="mx-2 text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+        <a href="https://facebook/" target="_blank" class="mx-2 text-white"><i class="fab fa-facebook fa-lg"></i></a>
+        <a href="https://instagram.com/" target="_blank" class="mx-2 text-white"><i class="fab fa-instagram fa-lg"></i></a>
+        <a href="https://wa.no/9779822248260/" target="_blank" class="mx-2 text-white"><i class="fab fa-whatsapp fa-lg"></i></a>
+      </div>
+      <div class="mt-3 d-flex justify-content-center gap-3 flex-wrap">
+        <a href="bs.html" class="btn btn-light fw-bold">← Back</a>
+        <a href="index.html" class="btn btn-light fw-bold">Move to Home &rarr;</a>
+      </div>
+      <small class="d-block mt-3">All &copy; right reserved @ 2025 | Binita BK</small>
+    </div>
+  </footer>
+  <!-- Font Awesome for social icons -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js"></script>
+  <script>
+    // Show an alert
+function greet() {
+  alert("Hello! Welcome to my ePortfolio.");
+}
+
+// Change text on button click
+function changeText() {
+  document.getElementById('js-demo-text').textContent = "Text changed by JavaScript!";
+}
+
+// Simple counter
+let count = 0;
+function incrementCounter() {
+  count++;
+  document.getElementById('counter').textContent = count;
+}
+
+// Dark mode toggle
+const darkModeToggle = document.getElementById('darkModeToggle');
+  darkModeToggle.addEventListener('click', function() {
+    document.body.classList.toggle('dark-mode');
+    if(document.body.classList.contains('dark-mode')) {
+      darkModeToggle.innerHTML = '<i class="fas fa-sun"></i> Light Mode';
+    } else {
+      darkModeToggle.innerHTML = '<i class="fas fa-moon"></i> Dark Mode';
+    }
+  });
+  function addNumbers(a, b) {
+      return a + b;
+    }
+    function changeDom() {
+      const para = document.getElementById('dom-demo');
+      para.textContent = "The DOM has been changed!";
+      para.style.color = "#d63384";
+      para.style.fontWeight = "bold";
+    }
+
+    // Back to Top Button functionality
+  window.addEventListener('scroll', function() {
+    document.getElementById('backToTop').style.display = window.scrollY > 300 ? 'block' : 'none';
+  });
+  document.getElementById('backToTop').onclick = function() {
+    window.scrollTo({top:0, behavior:'smooth'});
+  };
+
+  // Smooth scroll for Learn More button
+  document.getElementById('learnMoreBtn').addEventListener('click', function(e) {
+    e.preventDefault();
+    document.getElementById('about-js').scrollIntoView({ behavior: 'smooth' });
+  });
+  </script>
+</body>
+</html>
